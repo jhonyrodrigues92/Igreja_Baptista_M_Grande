@@ -204,15 +204,36 @@ footer{background:linear-gradient(100deg,#0c2923,#153f34 70%,#253b43)}
 @media(max-width:760px){.prayer-embed{height:760px}}
 @media(max-width:420px){.prayer-embed{height:860px}}.story-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}.story-actions .story-instagram{margin-top:0}@media(max-width:560px){.story-actions .btn{width:100%;justify-content:center}}
 
-/* Subtle parallax backgrounds across the homepage */
-.hero,.quick,.schedule,#direto,.recordings,.church-story,#eventos,#mural,.prayer,#fotos,footer{background-size:cover;background-position:center;background-attachment:fixed}
-.hero,.quick,.schedule{background-image:linear-gradient(135deg,rgba(248,246,240,.84),rgba(234,240,233,.86)),url('assets/parallax/jesus-01-encontro.jpg')}
-#direto{background-image:linear-gradient(135deg,rgba(248,246,240,.82),rgba(234,240,233,.86)),url('assets/parallax/jesus-02-cruz.jpg')}
-.recordings,.church-story,#eventos,#mural{background-image:linear-gradient(135deg,rgba(248,246,240,.86),rgba(234,240,233,.88)),url('assets/parallax/jesus-03-cruz-vazia.jpg')}
-.prayer,#fotos{background-image:linear-gradient(135deg,rgba(248,246,240,.84),rgba(249,242,227,.88)),url('assets/parallax/jesus-04-ressurreicao.jpg')}
-footer{background-image:linear-gradient(135deg,rgba(16,42,35,.91),rgba(20,65,51,.88)),url('assets/parallax/jesus-04-ressurreicao.jpg')}
-@media(max-width:760px){.hero,.quick,.schedule,#direto,.recordings,.church-story,#eventos,#mural,.prayer,#fotos,footer{background-attachment:scroll}}
-@media(prefers-reduced-motion:reduce){.hero,.quick,.schedule,#direto,.recordings,.church-story,#eventos,#mural,.prayer,#fotos,footer{background-attachment:scroll}}
+/* Four coordinated background scenes with stronger visibility and soft section edges. */
+.hero,.quick,.schedule,#direto,.recordings,.church-story,#eventos,#mural,.prayer,#fotos,footer{
+  background-size:100% 100%,cover;
+  background-position:center center,center center;
+  background-repeat:no-repeat,no-repeat;
+  background-attachment:scroll,fixed;
+  background-color:transparent;
+}
+.hero,.quick,.schedule{
+  background-image:linear-gradient(to bottom,rgba(247,245,239,.97) 0%,rgba(247,245,239,.62) 25%,rgba(247,245,239,.62) 75%,rgba(247,245,239,.97) 100%),url('assets/parallax/jesus-01-encontro.jpg');
+}
+#direto{
+  background-image:linear-gradient(to bottom,rgba(247,245,239,.97) 0%,rgba(247,245,239,.62) 25%,rgba(247,245,239,.62) 75%,rgba(247,245,239,.97) 100%),url('assets/parallax/jesus-02-cruz.jpg');
+}
+.recordings,.church-story,#eventos,#mural{
+  background-image:linear-gradient(to bottom,rgba(247,245,239,.97) 0%,rgba(247,245,239,.62) 25%,rgba(247,245,239,.62) 75%,rgba(247,245,239,.97) 100%),url('assets/parallax/jesus-03-cruz-vazia.jpg');
+}
+.prayer,#fotos{
+  background-image:linear-gradient(to bottom,rgba(247,245,239,.97) 0%,rgba(247,245,239,.62) 25%,rgba(247,245,239,.62) 75%,rgba(247,245,239,.97) 100%),url('assets/parallax/jesus-04-ressurreicao.jpg');
+}
+footer{
+  background-color:#102a23;
+  background-image:linear-gradient(to bottom,rgba(16,42,35,.98) 0%,rgba(16,42,35,.74) 50%,rgba(16,42,35,.98) 100%),url('assets/parallax/jesus-04-ressurreicao.jpg');
+}
+@media(max-width:760px){
+  .hero,.quick,.schedule,#direto,.recordings,.church-story,#eventos,#mural,.prayer,#fotos,footer{background-attachment:scroll,scroll}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero,.quick,.schedule,#direto,.recordings,.church-story,#eventos,#mural,.prayer,#fotos,footer{background-attachment:scroll,scroll}
+}
 </style>
 <style>.video-shelves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.video-shelf{min-width:0;overflow:hidden;border:1px solid #dce6d8;border-radius:22px;background:#fff;box-shadow:0 16px 38px #173b3212}.shelf-head{min-height:104px;display:grid;grid-template-columns:48px minmax(0,1fr) auto;align-items:center;gap:14px;padding:18px 20px;background:linear-gradient(120deg,#f4f8ed,#fff)}.shelf-icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(145deg,#e6f2bd,#cbe5cd);color:#173b32}.shelf-icon.live{background:linear-gradient(145deg,#ffe0c8,#f8c9a8);color:#9e442e}.shelf-icon svg{width:23px;height:23px;fill:currentColor}.shelf-icon.live svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.shelf-copy h3{margin:0;color:#173b32;font-size:1.05rem;line-height:1.2}.shelf-copy p{margin:5px 0 0;color:#65736a;font-size:.8rem;line-height:1.4}.shelf-count{white-space:nowrap;padding:6px 10px;border-radius:99px;background:#eaf2df;color:#285849;font-size:.7rem;font-weight:800}.video-shelf:nth-child(2) .shelf-count{background:#fff0e8;color:#a84f33}.video-player-wrap{background:#14251e}.video-player-wrap iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#14251e}.shelf-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;color:#65736a;font-size:.78rem}.youtube-player-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;padding:9px 13px;border:1px solid #dce6d8;border-radius:99px;background:#fff;color:#173b32;text-decoration:none;font-size:.8rem;font-weight:800;transition:transform .2s,box-shadow .2s}.youtube-player-link:hover{transform:translateY(-2px);box-shadow:0 7px 18px #173b3218}.youtube-player-link svg{width:20px;height:20px;fill:#f04438}@media(max-width:850px){.video-shelves{grid-template-columns:1fr}}@media(max-width:520px){.shelf-head{grid-template-columns:42px minmax(0,1fr);gap:11px;padding:15px}.shelf-icon{width:42px;height:42px}.shelf-count{grid-column:2;justify-self:start;margin-top:-8px}.shelf-footer{align-items:flex-start;flex-direction:column;padding:13px 15px}}
 </style><style>
