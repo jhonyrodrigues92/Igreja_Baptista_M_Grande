@@ -204,7 +204,7 @@ footer{background:linear-gradient(100deg,#0c2923,#153f34 70%,#253b43)}
 @media(max-width:760px){.prayer-embed{height:760px}}
 @media(max-width:420px){.prayer-embed{height:860px}}.story-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}.story-actions .story-instagram{margin-top:0}@media(max-width:560px){.story-actions .btn{width:100%;justify-content:center}}
 
-/* Four coordinated background scenes with stronger visibility and soft section edges. */
+/* Two continuous backgrounds: encounter first, resurrection through the lower page. */
 .hero,.quick,.schedule,#direto,.recordings,.church-story,#eventos,#mural,.prayer,#fotos,footer{
   background-size:100% 100%,cover;
   background-position:center center,center center;
@@ -212,21 +212,18 @@ footer{background:linear-gradient(100deg,#0c2923,#153f34 70%,#253b43)}
   background-attachment:scroll,fixed;
   background-color:transparent;
 }
-.hero,.quick,.schedule{
-  background-image:linear-gradient(to bottom,rgba(247,245,239,.97) 0%,rgba(247,245,239,.62) 25%,rgba(247,245,239,.62) 75%,rgba(247,245,239,.97) 100%),url('assets/parallax/jesus-01-encontro.jpg');
+.hero,.quick,.schedule,#direto,.recordings,.church-story{
+  background-image:linear-gradient(135deg,rgba(247,245,239,.62),rgba(247,245,239,.62)),url('assets/parallax/jesus-01-encontro.jpg');
 }
-#direto{
-  background-image:linear-gradient(to bottom,rgba(247,245,239,.97) 0%,rgba(247,245,239,.62) 25%,rgba(247,245,239,.62) 75%,rgba(247,245,239,.97) 100%),url('assets/parallax/jesus-02-cruz.jpg');
+#eventos{
+  background-image:linear-gradient(to bottom,rgba(247,245,239,.96),rgba(247,245,239,.62)),url('assets/parallax/jesus-04-ressurreicao.jpg');
 }
-.recordings,.church-story,#eventos,#mural{
-  background-image:linear-gradient(to bottom,rgba(247,245,239,.97) 0%,rgba(247,245,239,.62) 25%,rgba(247,245,239,.62) 75%,rgba(247,245,239,.97) 100%),url('assets/parallax/jesus-03-cruz-vazia.jpg');
-}
-.prayer,#fotos{
-  background-image:linear-gradient(to bottom,rgba(247,245,239,.97) 0%,rgba(247,245,239,.62) 25%,rgba(247,245,239,.62) 75%,rgba(247,245,239,.97) 100%),url('assets/parallax/jesus-04-ressurreicao.jpg');
+#mural,.prayer,#fotos{
+  background-image:linear-gradient(135deg,rgba(247,245,239,.62),rgba(247,245,239,.62)),url('assets/parallax/jesus-04-ressurreicao.jpg');
 }
 footer{
   background-color:#102a23;
-  background-image:linear-gradient(to bottom,rgba(16,42,35,.98) 0%,rgba(16,42,35,.74) 50%,rgba(16,42,35,.98) 100%),url('assets/parallax/jesus-04-ressurreicao.jpg');
+  background-image:linear-gradient(135deg,rgba(16,42,35,.76),rgba(16,42,35,.76)),url('assets/parallax/jesus-04-ressurreicao.jpg');
 }
 @media(max-width:760px){
   .hero,.quick,.schedule,#direto,.recordings,.church-story,#eventos,#mural,.prayer,#fotos,footer{background-attachment:scroll,scroll}
